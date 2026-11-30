@@ -5,9 +5,17 @@
 [ext_resource type="Texture2D" uid="uid://bjy31xux3qsls" path="res://Sprites/World/BG/House.png" id="3_b2bpf"]
 [ext_resource type="Texture2D" uid="uid://cby1lbml8aaha" path="res://Sprites/World/Tiles.png" id="4_7lihs"]
 [ext_resource type="Texture2D" uid="uid://5di3gs8vpwri" path="res://Sprites/World/BG/Clouds.png" id="5_b2bpf"]
+[ext_resource type="Shader" uid="uid://ce8w0uhhx2f26" path="res://Scenes/Game.gdshader" id="6_7lihs"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kdrg2"]
 size = Vector2(1030, 18)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_kdrg2"]
+shader = ExtResource("6_7lihs")
+shader_parameter/wiggle = 0.0
+shader_parameter/wiggle_speed = 0.0
+shader_parameter/smear = 1.0000000475
+shader_parameter/blur_samples = 15
 
 [node name="Node2D" type="Node2D" unique_id=933512456]
 
@@ -59,3 +67,8 @@ autoscroll = Vector2(-20, 0)
 z_index = -4
 texture = ExtResource("5_b2bpf")
 centered = false
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1503466190]
+material = SubResource("ShaderMaterial_kdrg2")
+offset_right = 256.0
+offset_bottom = 240.0
