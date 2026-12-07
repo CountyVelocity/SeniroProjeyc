@@ -10,9 +10,13 @@ config_version=5
 
 [application]
 
-config/name="New Game Project"
+config/name="Afterburn"
 config/features=PackedStringArray("4.7", "GL Compatibility")
-config/icon="res://icon.svg"
+config/icon="uid://doa37p50rd3r3"
+
+[autoload]
+
+Global="*uid://den1g6voxtr1p"
 
 [display]
 
@@ -26,6 +30,21 @@ window/stretch/scale_mode="integer"
 [editor]
 
 movie_writer/movie_file="C:/Users/dweber/Desktop/Contest/guhg.ogv"
+
+[file_customization]
+
+folder_colors={
+"res://Scenes/": "red",
+"res://Scripts/": "yellow",
+"res://Sprites/": "green"
+}
+
+[global_group]
+
+Collectable=""
+Attack=""
+Timer=""
+Poly=""
 
 [input]
 
@@ -66,6 +85,7 @@ crouch={
 
 [physics]
 
+common/physics_jitter_fix=0.8
 3d/physics_engine="Jolt Physics"
 
 [rendering]
@@ -74,5 +94,4 @@ textures/canvas_textures/default_texture_filter=0
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
-2d/snap/snap_2d_transforms_to_pixel=true
 2d/snap/snap_2d_vertices_to_pixel=true

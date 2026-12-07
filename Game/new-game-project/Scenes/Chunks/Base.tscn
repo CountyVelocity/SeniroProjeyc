@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://c17idhpnoex4n"]
 
 [ext_resource type="Texture2D" uid="uid://cby1lbml8aaha" path="res://Sprites/World/Tiles.png" id="1_vd1rw"]
+[ext_resource type="PackedScene" uid="uid://d1vq2ymo41sca" path="res://Scenes/Objects/Hover.tscn" id="2_xtuld"]
+[ext_resource type="PackedScene" uid="uid://bamrqpr1lx5uy" path="res://Scenes/Objects/Walk.tscn" id="3_r0cr0"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_t0bh4"]
 texture = ExtResource("1_vd1rw")
@@ -9,9 +11,23 @@ texture = ExtResource("1_vd1rw")
 1:0/0 = 0
 1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_jeram"]
+resource_name = "Enemies"
+scenes/1/scene = ExtResource("2_xtuld")
+scenes/2/scene = ExtResource("3_r0cr0")
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_xtuld"]
+resource_name = "Items"
+
 [sub_resource type="TileSet" id="TileSet_kdrg2"]
 physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_t0bh4")
+sources/1 = SubResource("TileSetScenesCollectionSource_jeram")
+sources/2 = SubResource("TileSetScenesCollectionSource_xtuld")
 
 [node name="Node2D" type="TileMapLayer" unique_id=1827510149]
 tile_set = SubResource("TileSet_kdrg2")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1724903085]
+anchor_mode = 0
+zoom = Vector2(4, 4)

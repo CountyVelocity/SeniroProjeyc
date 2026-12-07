@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://byy7r32tvuub5"]
+
+[ext_resource type="Script" uid="uid://dogfmxhhou58i" path="res://Scripts/Menu/GameOver.gd" id="1_2wrcb"]
+[ext_resource type="Texture2D" uid="uid://dx8ur3u1r88ia" path="res://Sprites/Menu/GameOver.jpg" id="2_sout5"]
+[ext_resource type="Shader" uid="uid://ce8w0uhhx2f26" path="res://Game.gdshader" id="3_sout5"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_8o0ac"]
+shader = ExtResource("3_sout5")
+shader_parameter/wiggle = 0.0
+shader_parameter/wiggle_speed = 0.0
+shader_parameter/smear = 1.0000000475
+shader_parameter/blur_samples = 15
+
+[node name="Node2D" type="Node2D" unique_id=397005528]
+script = ExtResource("1_2wrcb")
+
+[node name="GameOver" type="Sprite2D" parent="." unique_id=1967518409]
+position = Vector2(182, 130)
+scale = Vector2(0.4105, 0.253125)
+texture = ExtResource("2_sout5")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=185212831]
+material = SubResource("ShaderMaterial_8o0ac")
+offset_right = 256.0
+offset_bottom = 240.0

@@ -48,16 +48,16 @@ animations = [{
 size = Vector2(32, 32)
 
 [node name="Walk" type="AnimatedSprite2D" unique_id=733067597]
+position = Vector2(0, 8)
 sprite_frames = SubResource("SpriteFrames_kdrg2")
 animation = &"Hover"
 frame_progress = 0.13116056
 centered = false
 script = ExtResource("2_wpdr8")
-enemy_type = 1
 
 [node name="Hit" type="Area2D" parent="." unique_id=2054959167]
 collision_layer = 8
-collision_mask = 0
+collision_mask = 8
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Hit" unique_id=566757902]
 position = Vector2(16, 16)
@@ -71,3 +71,5 @@ collision_mask = 4
 position = Vector2(16, 16)
 scale = Vector2(0.75, 0.75)
 shape = SubResource("RectangleShape2D_arnce")
+
+[connection signal="area_entered" from="Hit" to="." method="_on_hit_area_entered"]

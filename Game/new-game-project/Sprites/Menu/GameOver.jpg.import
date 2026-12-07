@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dj7j0r885biv5"
-path="res://.godot/imported/Logo.png-f849e5ef6f49e4e3995b589c2186f5df.ctex"
+uid="uid://dx8ur3u1r88ia"
+path="res://.godot/imported/GameOver.jpg-895805656d8f15c1c4ce4d5aa4fdd718.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Sprites/Logo.png"
-dest_files=["res://.godot/imported/Logo.png-f849e5ef6f49e4e3995b589c2186f5df.ctex"]
+source_file="res://Sprites/Menu/GameOver.jpg"
+dest_files=["res://.godot/imported/GameOver.jpg-895805656d8f15c1c4ce4d5aa4fdd718.ctex"]
 
 [params]
 
