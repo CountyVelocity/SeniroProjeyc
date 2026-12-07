@@ -4,6 +4,10 @@
 [ext_resource type="Texture2D" uid="uid://dklynea2akxnf" path="res://Sprites/Chars/Rift-Player.png" id="1_rpqav"]
 [ext_resource type="Texture2D" uid="uid://doa37p50rd3r3" path="res://Sprites/Chars/Board.png" id="3_dewec"]
 [ext_resource type="Texture2D" uid="uid://0f4lwmebx6hd" path="res://Sprites/Object/Items.png" id="4_dewec"]
+[ext_resource type="AudioStream" uid="uid://daq56g1j7fjf3" path="res://Sound/SFX/Kill.wav" id="5_bhhdu"]
+[ext_resource type="AudioStream" uid="uid://qykht646a1c4" path="res://Sound/SFX/Hit.wav" id="6_megsn"]
+[ext_resource type="AudioStream" uid="uid://djecxircqpikb" path="res://Sound/SFX/Jump.wav" id="7_yoq75"]
+[ext_resource type="AudioStream" uid="uid://bin0xtlsk6lpp" path="res://Sound/SFX/Attack.wav" id="8_ksbbd"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_kyqiw"]
 atlas = ExtResource("1_rpqav")
@@ -125,7 +129,6 @@ position = Vector2(0, 6)
 shape = SubResource("RectangleShape2D_5ixxa")
 
 [node name="RayCast2D" type="RayCast2D" parent="." unique_id=312163043]
-position = Vector2(0, -10)
 target_position = Vector2(10, 0)
 
 [node name="Ceiling" type="RayCast2D" parent="." unique_id=966310640]
@@ -175,6 +178,22 @@ texture = ExtResource("3_dewec")
 
 [node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=2076233068]
 rect = Rect2(-24, -24, 48, 48)
+
+[node name="Kill" type="AudioStreamPlayer" parent="." unique_id=1949416873]
+stream = ExtResource("5_bhhdu")
+
+[node name="Hit" type="AudioStreamPlayer" parent="." unique_id=1225633934]
+stream = ExtResource("6_megsn")
+
+[node name="Jump" type="AudioStreamPlayer" parent="." unique_id=1236326363]
+stream = ExtResource("7_yoq75")
+
+[node name="Attack2" type="AudioStreamPlayer" parent="." unique_id=1473323972]
+stream = ExtResource("8_ksbbd")
+
+[node name="Attack4" type="AudioStreamPlayer" parent="." unique_id=783960000]
+stream = ExtResource("5_bhhdu")
+pitch_scale = 3.0
 
 [connection signal="area_entered" from="AttackBox" to="." method="_on_attack_box_area_entered"]
 [connection signal="area_entered" from="HurtBox" to="." method="_on_hurt_box_area_entered"]

@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="Afterburn"
+run/main_scene="uid://dt3gwc1bpmjak"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="uid://doa37p50rd3r3"
 
@@ -36,6 +37,7 @@ movie_writer/movie_file="C:/Users/dweber/Desktop/Contest/guhg.ogv"
 folder_colors={
 "res://Scenes/": "red",
 "res://Scripts/": "yellow",
+"res://Sound/": "blue",
 "res://Sprites/": "green"
 }
 

@@ -45,7 +45,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kdrg2"]
-size = Vector2(32, 32)
+size = Vector2(24, 32)
 
 [node name="Walk" type="AnimatedSprite2D" unique_id=733067597]
 position = Vector2(0, 8)

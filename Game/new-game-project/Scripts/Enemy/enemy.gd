@@ -11,7 +11,7 @@ func _physics_process(delta: float) -> void:
 		play("Hover")
 	else:
 		play("Walk")
-	position.x -= 10*delta
+	position.x -= 20*delta
 
 
 func _on_hit_area_entered(area: Area2D) -> void:

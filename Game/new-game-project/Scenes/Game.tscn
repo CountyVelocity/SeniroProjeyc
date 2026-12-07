@@ -7,6 +7,8 @@
 [ext_resource type="Texture2D" uid="uid://5di3gs8vpwri" path="res://Sprites/World/BG/Clouds.png" id="5_b2bpf"]
 [ext_resource type="Shader" uid="uid://ce8w0uhhx2f26" path="res://Game.gdshader" id="6_7lihs"]
 [ext_resource type="PackedScene" uid="uid://boajs4q8k1mbn" path="res://Scenes/Chunks/0.tscn" id="7_fgofq"]
+[ext_resource type="FontFile" uid="uid://bk4p7nrkw0qdw" path="res://SchoolFont.png" id="8_bf53h"]
+[ext_resource type="Script" uid="uid://b35mtsm8ak8dk" path="res://Scripts/Score.gd" id="9_71axn"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_kdrg2"]
 shader = ExtResource("6_7lihs")
@@ -15,11 +17,14 @@ shader_parameter/wiggle_speed = 0.0
 shader_parameter/smear = 1.0000000475
 shader_parameter/blur_samples = 15
 
+[sub_resource type="LabelSettings" id="LabelSettings_rs4fd"]
+font = ExtResource("8_bf53h")
+
 [node name="Node2D" type="Node2D" unique_id=933512456]
 script = ExtResource("1_fgofq")
 
 [node name="Player" parent="." unique_id=1654491021 instance=ExtResource("1_iukft")]
-position = Vector2(32, 200)
+position = Vector2(32, 180)
 
 [node name="BG" type="Node2D" parent="." unique_id=873849720]
 z_index = -100
@@ -37,7 +42,7 @@ autoscroll = Vector2(-40, 0)
 
 [node name="House" type="Sprite2D" parent="BG/HousePar" unique_id=121531]
 z_index = -3
-position = Vector2(0, 52)
+position = Vector2(0, 36)
 texture = ExtResource("3_b2bpf")
 centered = false
 
@@ -63,3 +68,21 @@ position = Vector2(256, 0)
 
 [node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=533064660]
 rect = Rect2(0, 0, 20, 20)
+
+[node name="Label" type="Label" parent="." unique_id=2088840812]
+z_index = 1
+offset_right = 72.0
+offset_bottom = 24.0
+text = "00000"
+label_settings = SubResource("LabelSettings_rs4fd")
+script = ExtResource("9_71axn")
+
+[node name="Label2" type="Label" parent="." unique_id=2059874138]
+modulate = Color(0.012617188, 0.012617188, 0.012617188, 1)
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 73.0
+offset_bottom = 25.0
+text = "00000"
+label_settings = SubResource("LabelSettings_rs4fd")
+script = ExtResource("9_71axn")

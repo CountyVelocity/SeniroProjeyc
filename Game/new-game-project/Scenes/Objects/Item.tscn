@@ -3,6 +3,8 @@
 [ext_resource type="Script" uid="uid://bvkwirindn7ea" path="res://Scripts/Objects/Item.gd" id="1_jqgq0"]
 [ext_resource type="Texture2D" uid="uid://0f4lwmebx6hd" path="res://Sprites/Object/Items.png" id="2_kugfl"]
 [ext_resource type="Texture2D" uid="uid://br2vwegcotnya" path="res://Sprites/Object/Collectables.png" id="3_kugfl"]
+[ext_resource type="AudioStream" uid="uid://bi7kx5r41thbg" path="res://Sound/SFX/Chip.wav" id="4_wcvwp"]
+[ext_resource type="AudioStream" uid="uid://dee0ua01le4ch" path="res://Sound/SFX/Time.wav" id="5_gbqg1"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_axalv"]
 atlas = ExtResource("2_kugfl")
@@ -162,6 +164,12 @@ animation = &"Chip"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2048527613]
 shape = SubResource("RectangleShape2D_otn04")
+
+[node name="Attack" type="AudioStreamPlayer" parent="." unique_id=664985561]
+stream = ExtResource("4_wcvwp")
+
+[node name="Time" type="AudioStreamPlayer" parent="." unique_id=1661691217]
+stream = ExtResource("5_gbqg1")
 
 [connection signal="area_entered" from="." to="." method="_on_area_entered"]
 [connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]

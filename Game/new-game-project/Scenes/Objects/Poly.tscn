@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://bvkwirindn7ea" path="res://Scripts/Objects/Item.gd" id="1_yes3g"]
 [ext_resource type="Texture2D" uid="uid://0f4lwmebx6hd" path="res://Sprites/Object/Items.png" id="2_ylfwu"]
 [ext_resource type="Texture2D" uid="uid://br2vwegcotnya" path="res://Sprites/Object/Collectables.png" id="3_ylfwu"]
+[ext_resource type="AudioStream" uid="uid://d26burafjc5gf" path="res://Sound/SFX/Poly.wav" id="4_3x7g0"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_axalv"]
 atlas = ExtResource("2_ylfwu")
@@ -164,6 +165,9 @@ frame_progress = 0.74022967
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2048527613]
 shape = SubResource("RectangleShape2D_otn04")
+
+[node name="Poly" type="AudioStreamPlayer" parent="." unique_id=825566008]
+stream = ExtResource("4_3x7g0")
 
 [connection signal="area_entered" from="." to="." method="_on_area_entered"]
 [connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]

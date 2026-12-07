@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://byy7r32tvuub5"]
 
 [ext_resource type="Script" uid="uid://dogfmxhhou58i" path="res://Scripts/Menu/GameOver.gd" id="1_2wrcb"]
+[ext_resource type="AudioStream" uid="uid://qykht646a1c4" path="res://Sound/SFX/Hit.wav" id="2_8o0ac"]
 [ext_resource type="Texture2D" uid="uid://dx8ur3u1r88ia" path="res://Sprites/Menu/GameOver.jpg" id="2_sout5"]
 [ext_resource type="Shader" uid="uid://ce8w0uhhx2f26" path="res://Game.gdshader" id="3_sout5"]
 
@@ -13,6 +14,10 @@ shader_parameter/blur_samples = 15
 
 [node name="Node2D" type="Node2D" unique_id=397005528]
 script = ExtResource("1_2wrcb")
+
+[node name="Hit" type="AudioStreamPlayer" parent="." unique_id=803763892]
+stream = ExtResource("2_8o0ac")
+autoplay = true
 
 [node name="GameOver" type="Sprite2D" parent="." unique_id=1967518409]
 position = Vector2(182, 130)
