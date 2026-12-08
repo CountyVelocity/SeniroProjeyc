@@ -1,0 +1,13 @@
+__Team__
+Drae "Delta" Weber - Code, Art
+Macy Poper - Writing, Testing, Concept Art
+
+
+__Outside Credits__
+Le_Blit - Music
+Goatmeal - NES Font
+cooltext.com - Burning Text Generator
+Godot - Game Engine
+Aseprite - Spriting Software
+Ahopness - CRT Shader
+Adobe Stock - Skeleton with a wet watch and a bird on his shoulder
