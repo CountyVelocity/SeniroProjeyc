@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://boajs4q8k1mbn" path="res://Scenes/Chunks/0.tscn" id="7_fgofq"]
 [ext_resource type="FontFile" uid="uid://bk4p7nrkw0qdw" path="res://SchoolFont.png" id="8_bf53h"]
 [ext_resource type="Script" uid="uid://b35mtsm8ak8dk" path="res://Scripts/Score.gd" id="9_71axn"]
+[ext_resource type="AudioStream" uid="uid://gykthijyue61" path="res://Sound/MUS/GAME.mp3" id="10_71axn"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_kdrg2"]
 shader = ExtResource("6_7lihs")
@@ -86,3 +87,7 @@ offset_bottom = 25.0
 text = "00000"
 label_settings = SubResource("LabelSettings_rs4fd")
 script = ExtResource("9_71axn")
+
+[node name="Game" type="AudioStreamPlayer" parent="." unique_id=1721152306]
+stream = ExtResource("10_71axn")
+autoplay = true

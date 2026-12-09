@@ -39,3 +39,10 @@ script = ExtResource("6_ba4ex")
 anchor_mode = 0
 enabled = false
 zoom = Vector2(4, 4)
+
+[connection signal="area_entered" from="Poly" to="Poly" method="_on_area_entered"]
+[connection signal="area_entered" from="@Area2D@53075" to="@Area2D@53075" method="_on_area_entered"]
+[connection signal="area_entered" from="@Area2D@53076" to="@Area2D@53076" method="_on_area_entered"]
+[connection signal="area_entered" from="@Area2D@53077" to="@Area2D@53077" method="_on_area_entered"]
+[connection signal="area_entered" from="@Area2D@53078" to="@Area2D@53078" method="_on_area_entered"]
+[connection signal="area_entered" from="@Area2D@53079" to="@Area2D@53079" method="_on_area_entered"]

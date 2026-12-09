@@ -10,6 +10,7 @@
 [ext_resource type="Shader" uid="uid://ce8w0uhhx2f26" path="res://Game.gdshader" id="8_f2sdx"]
 [ext_resource type="FontFile" uid="uid://b6i0ouocfbvs1" path="res://nintendo-nes-font.ttf" id="9_i5fw0"]
 [ext_resource type="Script" uid="uid://cpnvb7cahliv0" path="res://Scripts/Menu/high_score.gd" id="10_bmgaj"]
+[ext_resource type="AudioStream" uid="uid://dsq2cyb7uckht" path="res://Sound/MUS/TITLE.mp3" id="11_bmgaj"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vfeex"]
 atlas = ExtResource("1_s3lv5")
@@ -176,3 +177,7 @@ offset_bottom = 23.0
 text = "HISCORE:"
 label_settings = SubResource("LabelSettings_4yu48")
 script = ExtResource("10_bmgaj")
+
+[node name="Title" type="AudioStreamPlayer" parent="." unique_id=1522716547]
+stream = ExtResource("11_bmgaj")
+autoplay = true

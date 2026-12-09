@@ -4,6 +4,7 @@
 [ext_resource type="AudioStream" uid="uid://qykht646a1c4" path="res://Sound/SFX/Hit.wav" id="2_8o0ac"]
 [ext_resource type="Texture2D" uid="uid://dx8ur3u1r88ia" path="res://Sprites/Menu/GameOver.jpg" id="2_sout5"]
 [ext_resource type="Shader" uid="uid://ce8w0uhhx2f26" path="res://Game.gdshader" id="3_sout5"]
+[ext_resource type="AudioStream" uid="uid://b6037137u6wq3" path="res://Sound/MUS/DEATH.mp3" id="5_x83nv"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_8o0ac"]
 shader = ExtResource("3_sout5")
@@ -28,3 +29,7 @@ texture = ExtResource("2_sout5")
 material = SubResource("ShaderMaterial_8o0ac")
 offset_right = 256.0
 offset_bottom = 240.0
+
+[node name="Death" type="AudioStreamPlayer" parent="." unique_id=446939300]
+stream = ExtResource("5_x83nv")
+autoplay = true
