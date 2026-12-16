@@ -20,7 +20,7 @@ func _physics_process(delta: float) -> void:
 			$AnimatedSprite2D.play("jump")
 		if $RayCast2D.is_colliding() and velocity.y < 200:
 			$Attack4.play()
-			velocity.y = -700
+			velocity.y = -500
 			position.x -= 10
 
 	# Handle jump.

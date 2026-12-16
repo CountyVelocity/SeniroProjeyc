@@ -57,10 +57,12 @@ texture = ExtResource("5_b2bpf")
 centered = false
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1503466190]
+top_level = true
 z_index = 1000
 material = SubResource("ShaderMaterial_kdrg2")
 offset_right = 256.0
 offset_bottom = 240.0
+mouse_filter = 2
 
 [node name="Node2D2" parent="." unique_id=1827510149 instance=ExtResource("7_fgofq")]
 
